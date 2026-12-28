@@ -1,0 +1,3 @@
+name: agda-fermions
+include: src
+depend: standard-library-2.4 agda-probability agda-linear-algebra agda-number-theory agda-polynomial-algebra agda-module-theory
